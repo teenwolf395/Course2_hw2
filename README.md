@@ -1,30 +1,16 @@
-# Autoencoder dimensionality reduction + classification
+# Домашнее задание 2
+## Задача
 
-Files added:
+1. Самостоятельно изучить Иерархическую кластеризацию и DBSCAN, взять датасет из открытого источника для решения задачи кластеризации
+2. Самостоятельно рассмотреть Методы понижения размерности: UMAP и LDA
+3. Задание на создание автоэнкодера: Автоэнкодер для уменьшения размерности данных с последующей классификацией: Создание автоэнкодера, который снижает размерность высокоразмерных данных, после чего сжатые представления используются для задач классификации.
 
-- `autoencoder_classification.py` — end-to-end script: loads `heart.csv`, preprocesses, trains an autoencoder, extracts compressed features, trains a classifier, saves models and compressed features.
-- `requirements.txt` — Python dependencies.
+## Выводы
 
-Quick start:
-
-1. Create a virtual environment and install requirements:
-
-```bash
-python -m venv .venv
-.
-# Windows PowerShell
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-```
-
-2. Run the script from the repository folder (where `heart.csv` sits):
-
-```bash
-python autoencoder_classification.py
-```
-
-Outputs will be saved in `models/` (encoder, autoencoder, classifier and `compressed_features.csv`).
-
-Notes:
-- Adjust hyperparameters (latent dimension, epochs) inside the script as needed.
-- If TensorFlow installation is heavy, you can replace the classifier with a simple scikit-learn pipeline using the compressed features exported to `models/compressed_features.csv`.
+1. Были применены два алгоритма кластеризации — Иерархическая кластеризация и DBSCAN. Иерархическая кластеризация показала хорошую интерпретируемость: на дендрограмме удалось визуально определить оптимальное количество кластеров. DBSCAN позволил выделить кластеры различной плотности и корректно определить выбросы, которые не попали ни в одну группу.
+2. Были рассмотрены два подхода: UMAP — нелинейный метод, позволивший визуализировать многомерные данные в двумерном пространстве, сохраняя структуру кластеров. LDA — линейный метод, продемонстрировавший хорошее разделение классов при наличии меток.
+3. Реализован автоэнкодер со следующими итогами:
+    - Было признаков до применения автоэнкодера: 30 признаков
+    - Стало после автоэнкодера: 8 признаков
+    - Коэффициент сжатия (до/после): 3.75
+    - Свёртка: 73.33%
