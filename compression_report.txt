@@ -1,0 +1,4 @@
+Before: 30 features
+After: 8 features
+Compression ratio (before/after): 3.75
+Reduction: 73.33%

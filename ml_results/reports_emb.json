@@ -1,0 +1,107 @@
+[
+  {
+    "prefix": "emb",
+    "model": "LogReg",
+    "accuracy": 0.8292682926829268,
+    "f1": 0.8341232227488151,
+    "roc_auc": 0.9209523809523809,
+    "model_path": "ml_results\\model_emb_LogReg.joblib",
+    "classification_report": {
+      "0": {
+        "precision": 0.8282828282828283,
+        "recall": 0.82,
+        "f1-score": 0.8241206030150754,
+        "support": 100.0
+      },
+      "1": {
+        "precision": 0.8301886792452831,
+        "recall": 0.8380952380952381,
+        "f1-score": 0.8341232227488151,
+        "support": 105.0
+      },
+      "accuracy": 0.8292682926829268,
+      "macro avg": {
+        "precision": 0.8292357537640557,
+        "recall": 0.829047619047619,
+        "f1-score": 0.8291219128819453,
+        "support": 205.0
+      },
+      "weighted avg": {
+        "precision": 0.8292589958489636,
+        "recall": 0.8292682926829268,
+        "f1-score": 0.8292438960494298,
+        "support": 205.0
+      }
+    }
+  },
+  {
+    "prefix": "emb",
+    "model": "RandomForest",
+    "accuracy": 0.9512195121951219,
+    "f1": 0.9532710280373832,
+    "roc_auc": 0.978952380952381,
+    "model_path": "ml_results\\model_emb_RandomForest.joblib",
+    "classification_report": {
+      "0": {
+        "precision": 0.96875,
+        "recall": 0.93,
+        "f1-score": 0.9489795918367347,
+        "support": 100.0
+      },
+      "1": {
+        "precision": 0.9357798165137615,
+        "recall": 0.9714285714285714,
+        "f1-score": 0.9532710280373832,
+        "support": 105.0
+      },
+      "accuracy": 0.9512195121951219,
+      "macro avg": {
+        "precision": 0.9522649082568808,
+        "recall": 0.9507142857142857,
+        "f1-score": 0.9511253099370589,
+        "support": 205.0
+      },
+      "weighted avg": {
+        "precision": 0.951862832848512,
+        "recall": 0.9512195121951219,
+        "f1-score": 0.9511776445248717,
+        "support": 205.0
+      }
+    }
+  },
+  {
+    "prefix": "emb",
+    "model": "SVC-rbf",
+    "accuracy": 0.8292682926829268,
+    "f1": 0.8372093023255814,
+    "roc_auc": 0.9348571428571428,
+    "model_path": "ml_results\\model_emb_SVC-rbf.joblib",
+    "classification_report": {
+      "0": {
+        "precision": 0.8421052631578947,
+        "recall": 0.8,
+        "f1-score": 0.8205128205128205,
+        "support": 100.0
+      },
+      "1": {
+        "precision": 0.8181818181818182,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8372093023255814,
+        "support": 105.0
+      },
+      "accuracy": 0.8292682926829268,
+      "macro avg": {
+        "precision": 0.8301435406698565,
+        "recall": 0.8285714285714285,
+        "f1-score": 0.8288610614192009,
+        "support": 205.0
+      },
+      "weighted avg": {
+        "precision": 0.8298517913408799,
+        "recall": 0.8292682926829268,
+        "f1-score": 0.829064677051064,
+        "support": 205.0
+      }
+    }
+  }
+]

@@ -1,0 +1,4 @@
+prefix,model,accuracy,f1,roc_auc,model_path
+raw,LogReg,0.8731707317073171,0.8796296296296297,0.9444761904761905,ml_results\model_raw_LogReg.joblib
+raw,RandomForest,0.926829268292683,0.9302325581395349,0.9687619047619047,ml_results\model_raw_RandomForest.joblib
+raw,SVC-rbf,0.9512195121951219,0.9532710280373832,0.977047619047619,ml_results\model_raw_SVC-rbf.joblib
